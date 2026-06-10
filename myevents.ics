@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ical.marudot.com//iCal Event Maker
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+DTSTAMP:20260610T105523Z
+UID:1781088823255-78894@ical.marudot.com
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:First XV Event
+DESCRIPTION:Join us for the First XV Event\, an exclusive day bringing the Raging Bull community together. Expect a relaxed group walk\, refreshments on arrival\, and an afternoon celebrating connection\, movement\, and the spirit of the herd. Full itinerary and event details to follow via email.
+LOCATION:Coxhorne Farm\, London Rd\, Cheltenham GL52 6UY
+TRANSP:OPAQUE
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:First XV Event
+TRIGGER:-P2D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:First XV Event
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
